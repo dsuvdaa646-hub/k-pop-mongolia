@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+/* TITLE animation */
+.title {
+    margin: 20px;
+    opacity: 0;
+    animation: fadeDown 1s ease forwards;
+}
+
+/* GALLERY layout */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD style + animation */
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 1s ease forwards;
+}
+
+/* delay animation (дараалж гарч ирнэ) */
+.card:nth-child(1) {
+    animation-delay: 0.3s;
+}
+.card:nth-child(2) {
+    animation-delay: 0.6s;
+}
+.card:nth-child(3) {
+    animation-delay: 0.9s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card p {
+    margin-top: 10px;
+}
+
+/* KEYFRAMES */
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
